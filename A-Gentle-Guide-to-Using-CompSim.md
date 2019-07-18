@@ -13,14 +13,8 @@ Next, you need to download the simulator. It is distributed in a .jar file (shor
 /usr/java/jdk1.5.0/bin/java -jar ~cse240/public/PennSim.jar
 ```
 
-<!-- SCREENSHOT -->
-<h4 align="center">
-  <br>
-    <a href=""><img src="src/main/resources/github/CompSim100Alpha.png" alt="CompSim Alpha Screenshot"></a>
-  <br>
-    Screenshot of CompSim Alpha v1.0.0 running on Windows
-  <br>
-</h4> 
+![Screenshot of CompSim Alpha v1.0.0 running on Windows](https://raw.githubusercontent.com/dadler64/CompSim/master/src/main/resources/github/CompSim100Alpha.png)
+#### Screenshot of CompSim Alpha v1.0.0 running on Windows
 
 If you have any problems starting the simulator, please open an issue with the contents of your log. This will ensure the fastest response and fix for any issues.
 
